@@ -1,7 +1,5 @@
 # Dangerous Growth
 
-*Dangerous to business myths, not to your customers.*
-
 **An evidence-graded business playbook: marketing science, unit economics, behavioural psychology and intelligence-analysis tradecraft, for Claude Code.**
 
 Most "psychology of persuasion" content mixes solid findings with studies that failed to replicate, and rarely tells you which is which. This manual grades every item, so you know what can drive a decision and what you need to test first.
