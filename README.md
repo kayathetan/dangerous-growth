@@ -38,7 +38,7 @@ This free version is the full playbook. The **Verified Edition** adds:
 - **Corrected references**: fixes to three attributions that are still wrong in this free version.
 - **Claude Code extras**: slash commands, a reviewer agent and an always-on snippet, ready to drop in.
 
-Get it on Agensi: [Pricing, Growth & Launch Advisor](https://agensi.io/skills/pricing-growth-launch-advisor-evidence-graded)
+Get it on Agensi: [Pricing, Growth & Launch Advisor](https://www.agensi.io/r/KAYA?to=/skills/pricing-growth-launch-advisor-evidence-graded&utm_source=github)
 
 ## Install in Claude Code
 
