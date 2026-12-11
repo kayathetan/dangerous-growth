@@ -29,6 +29,17 @@ Most "psychology of persuasion" content mixes solid findings with studies that f
 | Practitioner | Field tool used by professionals; judged by usefulness |
 
 
+## Verified Edition
+
+This free version is the full playbook. The **Verified Edition** adds:
+
+- **Six step-by-step workflows**: diagnose a business problem, run a pre-mortem, test pricing, write a customer interview guide, plan a launch, and review growth.
+- **A verification log**: each key source checked against the paper, its abstract or a reliable secondary source, with the level stated honestly.
+- **Corrected references**: fixes to three attributions that are still wrong in this free version.
+- **Claude Code extras**: slash commands, a reviewer agent and an always-on snippet, ready to drop in.
+
+Get it on Agensi: [Pricing, Growth & Launch Advisor](https://agensi.io/skills/pricing-growth-launch-advisor-evidence-graded)
+
 ## Install in Claude Code
 
 **1. The skill.** Copy the skill folder into one of these locations:
