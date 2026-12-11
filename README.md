@@ -1,4 +1,6 @@
-# Influence Field Manual
+# Dangerous Growth
+
+*Dangerous to business myths, not to your customers.*
 
 **An evidence-graded business playbook: marketing science, unit economics, behavioural psychology and intelligence-analysis tradecraft, for Claude Code.**
 
